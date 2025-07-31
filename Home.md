@@ -28,7 +28,7 @@ Run fakesip on boot with Magisk
 
 ### 适用平台
 
-详见：[各系统支持情况](https://github.com/MikeWang000000/FakeSIP/wiki/%E5%90%84%E7%B3%BB%E7%BB%9F%E6%94%AF%E6%8C%81%E6%83%85%E5%86%B5)
+详见：[各系统支持情况](https://github.com/MikeWang000000/FakeSIP/wiki)
 
 内核： Linux >= 3.8
 
